@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Optimization Tags -->
     <title>FesPay 1.1.1 - Official Download</title>
@@ -15,22 +15,22 @@
     <meta property="og:description" content="Download FesPay 1.1.1 APK by ZiaMods. Rated 8.0 stars with 10,000+ downloads.">
     <meta property="og:type" content="website">
 
-<!-- Favicon -->
-<link rel="icon" href="/assets/images/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/images/favicon-180x180.png" sizes="180x180">
-<link rel="icon" type="image/png" href="/assets/images/favicon-192x192.png" sizes="192x192">
-<link rel="icon" type="image/png" href="/assets/images/favicon-512x512.png" sizes="512x512">
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="/assets/images/favicon-180x180.png" sizes="180x180">
+    <link rel="icon" type="image/png" href="/assets/images/favicon-192x192.png" sizes="192x192">
+    <link rel="icon" type="image/png" href="/assets/images/favicon-512x512.png" sizes="512x512">
 
-<!-- Web Manifest -->
-<link rel="manifest" href="/assets/images/site.webmanifest">
+    <!-- Web Manifest -->
+    <link rel="manifest" href="/assets/images/site.webmanifest">
 
-<!-- Microsoft Tile -->
-<meta name="msapplication-TileImage" content="/assets/images/favicon-270x270.png">
-<meta name="msapplication-TileColor" content="#ffffff">
+    <!-- Microsoft Tile -->
+    <meta name="msapplication-TileImage" content="/assets/images/favicon-270x270.png">
+    <meta name="msapplication-TileColor" content="#ffffff">
 
-<!-- Browser Theme -->
-<meta name="theme-color" content="#ffffff">
-
+    <!-- Browser Theme (Light & Dark Support) -->
+    <meta name="theme-color" content="#eef2f6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#070b14" media="(prefers-color-scheme: dark)">
 
     <!-- WebApp Schema: Google Search Name -->
     <script type="application/ld+json">
@@ -70,7 +70,6 @@
       }
     }
     </script>
-
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -142,7 +141,7 @@
             <!-- 1. App Hero Section (Logo, Name, Developer, In App Purchases) -->
             <section class="flex items-start gap-4 sm:gap-5">
                 
-                <!-- Clean Flat Modern FesPay App Icon (No 3D Depth) -->
+                <!-- Clean Flat Modern FesPay App Icon -->
                 <div class="w-[88px] h-[88px] sm:w-[96px] sm:h-[96px] rounded-[22px] overflow-hidden shrink-0 border border-sky-400/35 select-none bg-[#1faeff]">
                     <svg viewBox="0 0 200 200" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FesPay Logo">
                         <defs>
@@ -163,7 +162,7 @@
                         <!-- Squircle Base Fill -->
                         <rect width="200" height="200" fill="url(#iconBg)"/>
 
-                        <!-- Crisp Flat "FesPay" Wordmark (No 3D Extrusion Depth) -->
+                        <!-- Crisp Flat "FesPay" Wordmark -->
                         <g font-family="'Arial Rounded MT Bold', 'Inter', 'Segoe UI', sans-serif" font-weight="900" font-size="48" letter-spacing="-1.8">
                             <text x="15" y="117" fill="#ffffff">Fes</text>
                             <text x="95" y="117" fill="url(#greenFlat)">Pay</text>
@@ -177,7 +176,7 @@
                         FesPay
                     </h1>
 
-                    <!-- Developer Row (Smaller Name, Matching Verified Tick Color) -->
+                    <!-- Developer Row -->
                     <div class="flex items-center gap-1 mt-1.5">
                         <span class="text-[12px] font-semibold text-[#0ea5e9] tracking-tight leading-none">
                             ZiaMods
@@ -194,7 +193,7 @@
                         </svg>
                     </div>
 
-                    <!-- Smaller In App Purchases Label -->
+                    <!-- In App Purchases Label -->
                     <p class="text-[9.5px] font-medium text-slate-400 dark:text-slate-500 mt-1 leading-none">
                         In App Purchases
                     </p>
@@ -235,7 +234,7 @@
             <section>
                 <a href="https://github.com/secure-pk/FesPay/releases/download/v1.0.8-Pro/FesPay.apk"
                    id="downloadBtn"
-                   download
+                   download="FesPay.apk"
                    class="btn-premium w-full flex items-center justify-center gap-2.5 text-white py-3.5 rounded-xl font-bold text-[15px] tracking-wide shadow-[0_8px_20px_rgba(37,99,235,0.28)] active:scale-[0.98] transition-transform">
                     
                     <!-- Download SVG Icon -->
@@ -261,8 +260,8 @@
                     <h2 class="text-[15.5px] font-bold text-slate-900 dark:text-white">Screenshots</h2>
                 </div>
 
-                <!-- Horizontal Scroll Track -->
-                <div id="screenshotTrack" class="flex gap-3.5 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar cursor-grab active:cursor-grabbing select-none pb-1">
+                <!-- Horizontal Scroll Track (position: relative fixes card.offsetLeft calculation) -->
+                <div id="screenshotTrack" class="relative flex gap-3.5 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar cursor-grab active:cursor-grabbing select-none pb-1">
                     
                     <!-- SCREENSHOT 1: FesPay PRO Home Dashboard -->
                     <div class="screenshot-card snap-center shrink-0 w-[238px] h-[476px] rounded-[24px] bg-[#f4f7f9] border border-slate-200/90 dark:border-slate-700/80 overflow-hidden flex flex-col justify-between p-3 text-slate-900 relative">
@@ -313,14 +312,12 @@
                                     <span class="text-[10.5px] font-bold text-slate-800">Trending</span>
                                 </div>
                                 <div class="grid grid-cols-2 gap-2">
-                                    <!-- EasyPaisa Card (Lowered Green Arc with Clean Gap) -->
+                                    <!-- EasyPaisa Card -->
                                     <div class="bg-white rounded-xl px-2.5 py-2.5 border border-slate-200/70 flex items-center gap-2">
                                         <svg class="w-6 h-6 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <!-- Dark Rounded 'e' Body (Nudged Slightly Up) -->
                                             <g transform="translate(0, -1.6)">
                                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M20.2 7.5C12.8 7.5 7.5 12.2 7.5 18.4C7.5 23.6 11.7 27.3 18.8 27.3H28.8C30.4 27.3 31.4 26.2 31.4 24.7C31.4 23.5 30.6 22.7 29.1 22.7H19.4C15.5 22.7 13.4 21.4 13.1 19.3H29.6C31.4 19.3 32.5 18.2 32.5 16.4C32.5 11.2 27.5 7.5 20.2 7.5ZM13.3 15.5C13.9 13 16.5 11.6 20.1 11.6C23.7 11.6 26.2 13 26.8 15.5H13.3Z" fill="#23282e"/>
                                             </g>
-                                            <!-- Vibrant Green Bottom Crescent (Lowered Cleanly) -->
                                             <g transform="translate(0, 3.2)">
                                                 <path d="M8.4 24.4C10.9 29.8 15.6 32.8 21.2 32.8C26.5 32.8 30.8 30.2 32.9 26.2C33.3 25.4 32.8 24.5 31.9 24.4L28.7 24.2C27.2 26.8 24.5 28.2 21.1 28.2C17.4 28.2 14.5 26.7 12.8 23.8L8.4 24.4Z" fill="#00b341"/>
                                             </g>
@@ -328,14 +325,11 @@
                                         <span class="text-[9.5px] font-bold text-slate-800 truncate">EasyPaisa</span>
                                     </div>
 
-                                    <!-- JazzCash Card (Interlocking Golden-Yellow & Crimson-Red Wings) -->
+                                    <!-- JazzCash Card -->
                                     <div class="bg-white rounded-xl px-2.5 py-2.5 border border-slate-200/70 flex items-center gap-2">
                                         <svg class="w-6 h-6 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <!-- Left Golden-Yellow Wing -->
                                             <path d="M10.5 9.5C15.5 10.2 19.5 14.5 19.5 20C19.5 25.5 15.5 29.8 10.5 30.5C8.5 30.8 7.5 29 8.7 27.4C11.2 24.2 12.4 22.1 12.4 20C12.4 17.9 11.2 15.8 8.7 12.6C7.5 11 8.5 9.2 10.5 9.5Z" fill="#f5b800"/>
-                                            <!-- Right Crimson-Red Wing -->
                                             <path d="M29.5 9.5C24.5 10.2 20.5 14.5 20.5 20C20.5 25.5 24.5 29.8 29.5 30.5C31.5 30.8 32.5 29 31.3 27.4C28.8 24.2 27.6 22.1 27.6 20C27.6 17.9 28.8 15.8 31.3 12.6C32.5 11 31.5 9.2 29.5 9.5Z" fill="#d91e2a"/>
-                                            <!-- Center Overlap Accent -->
                                             <path d="M18.6 14.5C20.1 16.1 21.4 18 21.4 20C21.4 22 20.1 23.9 18.6 25.5C17.4 23.9 16.8 22 16.8 20C16.8 18 17.4 16.1 18.6 14.5Z" fill="#ef6c00"/>
                                         </svg>
                                         <span class="text-[9.5px] font-bold text-slate-800 truncate">JazzCash</span>
@@ -373,9 +367,9 @@
                                 </div>
                             </div>
 
-                            <!-- Others Apps Section -->
+                            <!-- Other Apps Section -->
                             <div>
-                                <div class="text-[10.5px] font-bold text-slate-800 mb-1.5 px-0.5">Others Apps</div>
+                                <div class="text-[10.5px] font-bold text-slate-800 mb-1.5 px-0.5">Other Apps</div>
                                 <div class="grid grid-cols-2 gap-2">
                                     <div class="bg-white rounded-xl p-2.5 border border-slate-200/70 flex items-center gap-2">
                                         <div class="w-5 h-5 rounded-full bg-slate-100 shrink-0"></div>
@@ -446,7 +440,7 @@
                             <!-- Welcome Heading -->
                             <div class="text-center pt-1">
                                 <div class="text-[16.5px] font-extrabold tracking-tight text-slate-900 leading-tight">Welcome To FesPay</div>
-                                <div class="text-[9.5px] font-medium text-slate-400 mt-1">Make Your FesPay iD</div>
+                                <div class="text-[9.5px] font-medium text-slate-400 mt-1">Make Your FesPay ID</div>
                             </div>
 
                             <!-- Input Form Card -->
@@ -537,26 +531,29 @@
                 </div>
             </section>
 
-            <!-- 6. Disclaimer Section (Warm Amber Styling Preserved) -->
+            <!-- 6. Disclaimer Section (Updated Text & Bold Formatting) -->
             <section class="w-full bg-amber-50/85 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-800/50 rounded-2xl p-3.5 text-left">
                 <div class="font-mono text-[10px] sm:text-[10.5px] tracking-tight leading-[1.55] text-amber-900/90 dark:text-amber-200/90">
                     <div class="mb-1.5 font-bold text-[11px] text-amber-950 dark:text-amber-100 tracking-normal">● 𝐃𝐢𝐬𝐜𝐥𝐚𝐢𝐦𝐞𝐫 :</div>
-                    <div class="flex gap-1.5 mb-1">
+                    <div class="flex gap-1.5 mb-1.5">
                         <span class="shrink-0 font-bold">❶ :</span>
-                        <p>Yeh app <strong class="font-bold text-amber-950 dark:text-white">"FesPay"</strong> sirf entertainment ke liye aik prank/fake app hai. Is ka kisi real bank ya financial service se koi taalluq nahi hai.</p>
+                        <p>
+                            This application <strong class="font-extrabold text-amber-950 dark:text-white">"FesPay"</strong> is a purely entertainment-based <strong class="font-extrabold text-amber-950 dark:text-white">{Fake}</strong>.<br>
+                            It does not perform real transactions and has no link with any actual financial services.
+                        </p>
                     </div>
-                    <div class="flex gap-1.5 mb-1">
+                    <div class="flex gap-1.5 mb-1.5">
                         <span class="shrink-0 font-bold">❷ :</span>
-                        <p>Is app ko sirf fun aur prank ke liye use karein. Kisi bhi galat istemaal ya fraud ki zimmedari user ki hogi.</p>
+                        <p>Use this app only for fun and prank purposes. Any misuse, fraud or illegal activity is the sole responsibility of the user.</p>
                     </div>
                     <div class="flex gap-1.5">
                         <span class="shrink-0 font-bold">❸ :</span>
-                        <p>Developer kisi bhi qisam ke nuqsan ya galat fehmi ka zimmedar nahi hoga.</p>
+                        <p>The developer is not liable for any misunderstanding, damage, or financial loss resulting from the use of this app.</p>
                     </div>
                 </div>
             </section>
 
-            <!-- 8. Information Section -->
+            <!-- 7. Information Section -->
             <section class="flex flex-col">
                 <h2 class="text-[15.5px] font-bold text-slate-900 dark:text-white mb-2">Information</h2>
                 <div class="divide-y divide-slate-200/80 dark:divide-slate-800 text-[13px]">
@@ -574,9 +571,9 @@
                     </div>
                     <div class="flex justify-between items-center py-2.5">
                         <span class="text-slate-500 dark:text-slate-400">In-App Purchases</span>
-                        <div class="relative flex items-center justify-end">
-                            <span class="text-[11.5px] font-semibold text-slate-900 dark:text-slate-100 leading-none">Rs.999 To Rs.9,999</span>
-                            <span class="absolute right-0 top-full mt-[1px] text-[6.5px] font-medium text-slate-400 dark:text-slate-500 leading-none whitespace-nowrap">Per Package</span>
+                        <div class="flex flex-col items-end">
+                            <span class="text-[11.5px] font-semibold text-slate-900 dark:text-slate-100 leading-tight">Rs.999 To Rs.9,999</span>
+                            <span class="text-[7px] font-medium text-slate-400 dark:text-slate-500 leading-none mt-0.5 whitespace-nowrap">Per Package</span>
                         </div>
                     </div>
                     <div class="flex justify-between items-center py-2.5">
@@ -601,71 +598,79 @@
 
     <script>
         (function () {
-            // --- Download Button Behavior ---
+            'use strict';
+
+            // --- 1. Download Button Behavior (Clean state reset without forced reload or blocked iframes) ---
             const downloadBtn = document.getElementById('downloadBtn');
             const btnText = document.getElementById('btnText');
             const downloadIcon = document.getElementById('downloadIcon');
             const spinnerIcon = document.getElementById('spinnerIcon');
 
-            if (downloadBtn) {
+            if (downloadBtn && btnText && downloadIcon && spinnerIcon) {
+                let isDownloading = false;
+                let resetTimer = null;
+
+                const resetButtonState = () => {
+                    isDownloading = false;
+                    btnText.textContent = 'Download Now';
+                    downloadIcon.classList.remove('hidden');
+                    spinnerIcon.classList.add('hidden');
+                    downloadBtn.classList.remove('pointer-events-none', 'opacity-90');
+                    downloadBtn.removeAttribute('aria-busy');
+                };
+
                 downloadBtn.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    const downloadUrl = downloadBtn.getAttribute('href');
+                    if (isDownloading) {
+                        e.preventDefault();
+                        return;
+                    }
 
-                    btnText.textContent = 'Downloading...';
-                    downloadIcon.classList.add('hidden');
-                    spinnerIcon.classList.remove('hidden');
-                    downloadBtn.classList.add('pointer-events-none', 'opacity-90');
+                    try {
+                        isDownloading = true;
+                        btnText.textContent = 'Downloading...';
+                        downloadIcon.classList.add('hidden');
+                        spinnerIcon.classList.remove('hidden');
+                        downloadBtn.classList.add('pointer-events-none', 'opacity-90');
+                        downloadBtn.setAttribute('aria-busy', 'true');
 
-                    const hiddenIframe = document.createElement('iframe');
-                    hiddenIframe.style.display = 'none';
-                    hiddenIframe.src = downloadUrl;
-                    document.body.appendChild(hiddenIframe);
+                        // Allow the native anchor download to proceed cleanly, then restore the button
+                        clearTimeout(resetTimer);
+                        resetTimer = setTimeout(resetButtonState, 4000);
+                    } catch (err) {
+                        resetButtonState();
+                    }
+                });
 
-                    let downloadPromptOpened = false;
-
-                    const onWindowBlur = () => {
-                        downloadPromptOpened = true;
-                    };
-
-                    const onWindowFocus = () => {
-                        if (downloadPromptOpened) {
-                            window.removeEventListener('blur', onWindowBlur);
-                            window.removeEventListener('focus', onWindowFocus);
-                            setTimeout(() => {
-                                window.location.reload();
-                            }, 500);
-                        }
-                    };
-
-                    window.addEventListener('blur', onWindowBlur);
-                    window.addEventListener('focus', onWindowFocus);
-
-                    setTimeout(() => {
-                        window.location.reload();
-                    }, 6000);
+                // Restore button immediately if user returns after save dialog
+                window.addEventListener('focus', () => {
+                    if (isDownloading) {
+                        clearTimeout(resetTimer);
+                        resetTimer = setTimeout(resetButtonState, 800);
+                    }
                 });
             }
 
-            // --- Slideable Screenshots Carousel Logic (Swipe, Drag, Click-to-Slide & Fluid Dots) ---
+            // --- 2. Slideable Screenshots Carousel Logic (Smooth Drag, Swipe, Click-to-Slide & Synced Dots) ---
             const track = document.getElementById('screenshotTrack');
-            const cards = document.querySelectorAll('.screenshot-card');
-            const dots = document.querySelectorAll('.screenshot-dot');
+            const cards = Array.from(document.querySelectorAll('.screenshot-card'));
+            const dots = Array.from(document.querySelectorAll('.screenshot-dot'));
 
-            if (track) {
+            if (track && cards.length > 0) {
                 let isDown = false;
                 let hasDragged = false;
                 let startX = 0;
-                let scrollLeft = 0;
+                let startScrollLeft = 0;
 
                 const updateActiveDot = (activeIndex) => {
                     dots.forEach((dot, idx) => {
                         if (idx === activeIndex) {
                             dot.classList.remove('w-[6px]', 'bg-slate-300', 'dark:bg-slate-600');
                             dot.classList.add('w-6', 'bg-slate-800', 'dark:bg-white');
+                            dot.setAttribute('aria-current', 'true');
                         } else {
                             dot.classList.remove('w-6', 'bg-slate-800', 'dark:bg-white');
                             dot.classList.add('w-[6px]', 'bg-slate-300', 'dark:bg-slate-600');
+                            dot.removeAttribute('aria-current');
                         }
                     });
                 };
@@ -681,38 +686,53 @@
                     updateActiveDot(index);
                 };
 
+                const endDrag = () => {
+                    if (!isDown) return;
+                    isDown = false;
+                    // Restore smooth scroll & snap behavior after manual drag
+                    track.style.scrollBehavior = '';
+                    track.style.scrollSnapType = '';
+                };
+
                 track.addEventListener('mousedown', (e) => {
                     isDown = true;
                     hasDragged = false;
-                    startX = e.pageX - track.offsetLeft;
-                    scrollLeft = track.scrollLeft;
+                    startX = e.clientX;
+                    startScrollLeft = track.scrollLeft;
+                    // Temporarily disable snap & smooth scroll to prevent drag jitter
+                    track.style.scrollBehavior = 'auto';
+                    track.style.scrollSnapType = 'none';
                 });
 
-                track.addEventListener('mouseleave', () => {
-                    isDown = false;
-                });
-
-                track.addEventListener('mouseup', () => {
-                    isDown = false;
-                });
+                window.addEventListener('mouseup', endDrag);
+                track.addEventListener('mouseleave', endDrag);
 
                 track.addEventListener('mousemove', (e) => {
                     if (!isDown) return;
                     e.preventDefault();
-                    const x = e.pageX - track.offsetLeft;
-                    const delta = x - startX;
+                    const delta = e.clientX - startX;
                     if (Math.abs(delta) > 6) {
                         hasDragged = true;
                     }
-                    track.scrollLeft = scrollLeft - delta * 1.4;
+                    track.scrollLeft = startScrollLeft - delta * 1.25;
                 });
 
-                // Sync fluid pill dots on scroll
+                // Sync fluid pill dots based on the card closest to the track center
                 track.addEventListener('scroll', () => {
-                    const maxScroll = track.scrollWidth - track.clientWidth;
-                    if (maxScroll <= 0) return;
-                    const activeIdx = track.scrollLeft > maxScroll / 2 ? 1 : 0;
-                    updateActiveDot(activeIdx);
+                    const trackCenter = track.scrollLeft + track.clientWidth / 2;
+                    let closestIdx = 0;
+                    let minDist = Infinity;
+
+                    cards.forEach((card, idx) => {
+                        const cardCenter = card.offsetLeft + card.offsetWidth / 2;
+                        const dist = Math.abs(trackCenter - cardCenter);
+                        if (dist < minDist) {
+                            minDist = dist;
+                            closestIdx = idx;
+                        }
+                    });
+
+                    updateActiveDot(closestIdx);
                 }, { passive: true });
 
                 // Click or tap on any screenshot to smoothly auto-slide it into view
@@ -733,5 +753,4 @@
         })();
     </script>
 </body>
-</html>ody>
 </html>
